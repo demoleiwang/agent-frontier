@@ -3,6 +3,8 @@
 
 | Date | Title | Topics | Score | Status | Source tags |
 |---|---|---|---|---|---|
+| 2026-11-30 | [People must remain in control of the future](https://openai.com/index/people-must-remain-in-control-of-the-future) | — | 0.00 | 🆕 new | Company |
+| 2026-11-30 | [Smart Biz iT builds a cyber coach for small businesses with dots](https://openai.com/business/customer-stories/smart-biz-it-dots) | — | 0.00 | 🆕 new |  |
 | 2026-11-24 | [Clay helps sales teams win with Codex and ChatGPT](https://openai.com/business/customer-stories/clay-plugins-openai) | — | 0.00 | 🆕 new |  |
 | 2026-11-24 | [GPT-6 models demonstrate intrinsic protein-design capabilities](https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities) | — | 0.00 | 🆕 new | Science |
 | 2026-11-24 | [How iFood scales coding agents across 15,000 repositories](https://openai.com/business/customer-stories/ifood) | `agent-infra` | 0.50 | 🆕 new |  |

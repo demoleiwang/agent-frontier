@@ -3,6 +3,8 @@
 
 | Date | Title | Topics | Score | Status | Source tags |
 |---|---|---|---|---|---|
+| 2026-12-01 | [Voxtral Transcribe 3: Under the hood.](https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive) | — | 0.00 | 🆕 new | News |
+| 2026-11-30 | [Introducing Mistral Multimodal Embed](https://mistral.ai/news/mistral-multimodal-embed) | — | 0.00 | 🆕 new | News |
 | 2026-11-05 | [Le Chonk brings the brains. Studio puts it to work.](https://mistral.ai/news/build-with-studio) | `agent-infra` | 0.17 | 🆕 new | News |
 | 2026-10-29 | [Le Chonk: Built for Coders, Trusted by Defenders.](https://mistral.ai/news/mistral-large-4-oss) | — | 0.00 | 🆕 new | News |
 | 2026-10-21 | [Mistral Advances AI for Engineering with NVIDIA](https://mistral.ai/news/mistral-nvidia-ai-for-industrial-engineering) | — | 0.00 | 🆕 new | News |
