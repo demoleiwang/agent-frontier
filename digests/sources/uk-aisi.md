@@ -3,8 +3,10 @@
 
 | Date | Title | Topics | Score | Status | Source tags |
 |---|---|---|---|---|---|
+| 2026-12-02 | [How AI systems are becoming harder to monitor](https://www.aisi.gov.uk/blog/how-ai-systems-are-becoming-harder-to-monitor) | — | 0.00 | 🆕 new |  |
+| 2026-12-02 | [Technical primer: The monitorability of frontier AI systems](https://www.aisi.gov.uk/blog/technical-primer-the-monitorability-of-frontier-ai-systems) | — | 0.00 | 🆕 new |  |
 | 2026-12-01 | [GPT-6 Astra and GPT-6.2 Astra solve Zero Energy, our hardest cyber range to date](https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date) | — | 0.00 | 🆕 new |  |
-| 2026-11-30 | [Letter to Prime Minister Andy Burnham from AI Security Institute: 29 November 2026](https://www.aisi.gov.uk/blog/letter-to-prime-minister-andy-burnham-from-ai-security-institute-29-november-2026) | — | 0.00 | 🆕 new |  |
+| 2026-11-30 | [Letter to Prime Minister Andy Burnham from AI Security Institute](https://www.aisi.gov.uk/blog/letter-to-prime-minister-andy-burnham-from-ai-security-institute-29-november-2026) | — | 0.00 | 🆕 new |  |
 | 2026-11-30 | [Technical primer: how AI is being used to build AI](https://www.aisi.gov.uk/blog/technical-primer-how-ai-is-being-used-to-build-ai) | — | 0.00 | 🆕 new |  |
 | 2026-11-23 | [Attack policy selection can make monitor evaluations misleading](https://www.aisi.gov.uk/blog/attack-policy-selection-can-make-monitor-evaluations-misleading) | — | 0.00 | 🆕 new |  |
 | 2026-10-26 | [Can AI coding agents rebuild biological AI tools from a paper?](https://www.aisi.gov.uk/blog/can-ai-coding-agents-rebuild-biological-ai-tools-from-a-paper) | `agent-infra` | 0.50 | 🆕 new |  |

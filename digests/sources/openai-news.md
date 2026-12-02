@@ -3,6 +3,10 @@
 
 | Date | Title | Topics | Score | Status | Source tags |
 |---|---|---|---|---|---|
+| 2026-12-02 | [Bringing dots to more people in ChatGPT](https://openai.com/index/bringing-dots-to-more-people-in-chatgpt) | `personal-agent` | 0.17 | 🆕 new | Product |
+| 2026-12-02 | [OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots](https://openai.com/index/expanding-our-salesforce-partnership) | `office-agent` | 0.50 | 🆕 new | Company |
+| 2026-12-02 | [The demand for frontier intelligence](https://openai.com/index/the-demand-for-frontier-intelligence) | — | 0.00 | 🆕 new | Research |
+| 2026-12-01 | [OpenAI and AWS expand partnership at re:Invent](https://openai.com/index/openai-aws-reinvent-2026) | — | 0.00 | 🆕 new | Company |
 | 2026-11-30 | [People must remain in control of the future](https://openai.com/index/people-must-remain-in-control-of-the-future) | — | 0.00 | 🆕 new | Company |
 | 2026-11-30 | [Smart Biz iT builds a cyber coach for small businesses with dots](https://openai.com/business/customer-stories/smart-biz-it-dots) | — | 0.00 | 🆕 new |  |
 | 2026-11-24 | [Clay helps sales teams win with Codex and ChatGPT](https://openai.com/business/customer-stories/clay-plugins-openai) | — | 0.00 | 🆕 new |  |
@@ -30,7 +34,7 @@
 | 2026-11-18 | [Advancing chip design with OpenAI models](https://openai.com/index/advancing-chip-design-with-our-models) | — | 0.00 | 🆕 new | Research |
 | 2026-11-18 | [Inside the Codex sandbox](https://openai.com/index/inside-the-codex-sandbox) | `agent-eval-safety` `agent-infra` | 0.40 | 🆕 new | Engineering |
 | 2026-11-18 | [Le Groupe Figaro and OpenAI partner to bring Le Figaro journalism to ChatGPT](https://openai.com/index/le-groupe-figaro-and-openai-announce-partnership) | — | 0.00 | 🆕 new | Company |
-| 2026-11-18 | [Managing frontier AI risk: From training to deployment](https://openai.com/index/managing-frontier-ai-risk) | — | 0.00 | 🆕 new | Safety |
+| 2026-11-18 | [Managing frontier AI risk: From training to deployment](https://openai.com/index/managing-frontier-ai-risk) | — | 0.00 | 🆕 new | Safety and Alignment |
 | 2026-11-18 | [Research acceleration: The jagged frontier](https://openai.com/index/research-acceleration-jagged-frontier) | `agent-infra` | 0.25 | 🆕 new | Research |
 | 2026-11-18 | [How Sumitomo Life’s leaders helped teams adopt ChatGPT Enterprise](https://openai.com/business/customer-stories/sumitomo-life) | — | 0.00 | 🆕 new |  |
 | 2026-11-18 | [The Silent Consensus](https://openai.com/index/the-silent-consensus) | — | 0.00 | 🆕 new | Intelligence Age |
