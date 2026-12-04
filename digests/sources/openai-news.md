@@ -3,8 +3,14 @@
 
 | Date | Title | Topics | Score | Status | Source tags |
 |---|---|---|---|---|---|
+| 2026-12-03 | [How we measure alignment](https://openai.com/index/how-we-measure-alignment) | — | 0.00 | 🆕 new | Safety and Alignment |
+| 2026-12-03 | [Intuit and OpenAI build NightFalcon to secure complex workflows](https://openai.com/business/customer-stories/intuit) | — | 0.00 | 🆕 new |  |
+| 2026-12-03 | [Pillsbury is rethinking access to its collective legal knowledge](https://openai.com/business/customer-stories/pillsbury) | — | 0.00 | 🆕 new |  |
 | 2026-12-02 | [Bringing dots to more people in ChatGPT](https://openai.com/index/bringing-dots-to-more-people-in-chatgpt) | `personal-agent` | 0.17 | 🆕 new | Product |
 | 2026-12-02 | [OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots](https://openai.com/index/expanding-our-salesforce-partnership) | `office-agent` | 0.50 | 🆕 new | Company |
+| 2026-12-02 | [How GoDaddy brings OpenAI Daybreak into everyday security work](https://openai.com/business/customer-stories/godaddy) | — | 0.00 | 🆕 new |  |
+| 2026-12-02 | [Joint statement on transition to post-quantum cryptography](https://openai.com/index/joint-statement-post-quantum-cryptography) | — | 0.00 | 🆕 new | Security |
+| 2026-12-02 | [How Leave a Nest’s CIO caught an outdated slide with his dot](https://openai.com/business/customer-stories/leave-a-nest) | — | 0.00 | 🆕 new |  |
 | 2026-12-02 | [The demand for frontier intelligence](https://openai.com/index/the-demand-for-frontier-intelligence) | — | 0.00 | 🆕 new | Research |
 | 2026-12-01 | [OpenAI and AWS expand partnership at re:Invent](https://openai.com/index/openai-aws-reinvent-2026) | — | 0.00 | 🆕 new | Company |
 | 2026-11-30 | [People must remain in control of the future](https://openai.com/index/people-must-remain-in-control-of-the-future) | — | 0.00 | 🆕 new | Company |

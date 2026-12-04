@@ -3,6 +3,8 @@
 
 | Date | Title | Topics | Score | Status | Source tags |
 |---|---|---|---|---|---|
+| 2026-12-03 | [Looking back on the 2026 midterms](https://www.anthropic.com/research/2026-midterms) | — | 0.00 | 🆕 new |  |
+| 2026-12-03 | [Containing AI agents with honeytokens](https://www.anthropic.com/research/honeytokens) | `agent-infra` `env-construction` | 0.50 | 🆕 new |  |
 | 2026-12-02 | [Finding logic bugs without general-purpose bug oracles](https://www.anthropic.com/research/finding-logic-bugs) | `agent-infra` | 0.17 | 🆕 new |  |
 | 2026-12-02 | [Wellbeing and AI use: a study of 2,000 Claude users](https://www.anthropic.com/research/wellbeing-ai-use) | — | 0.00 | 🆕 new |  |
 | 2026-11-30 | [Finding and fixing an 18-year-old vulnerability in server firmware](https://www.anthropic.com/research/server-firmware-vulnerability) | `professional-agent` | 0.17 | 🆕 new |  |

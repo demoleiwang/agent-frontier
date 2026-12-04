@@ -3,6 +3,7 @@
 
 | Date | Title | Topics | Score | Status | Source tags |
 |---|---|---|---|---|---|
+| 2026-12-03 | [Introducing Mistral Crash Dynamics.](https://mistral.ai/news/mistral-crash-dynamics) | — | 0.00 | 🆕 new | News |
 | 2026-12-02 | [Content authenticity and detection tools for generative AI transparency](https://mistral.ai/news/content-authenticity) | — | 0.00 | 🆕 new | News |
 | 2026-12-02 | [GLM-5.4 is now available on Mistral Cloud, on day zero.](https://mistral.ai/news/glm-5-4) | — | 0.00 | 🆕 new | News |
 | 2026-12-02 | [Keyrings and TextOrca: a diversity-preserving, distortion-free watermark and a stronger detector, served under speculative decoding](https://mistral.ai/news/keyrings-textorca-watermark) | — | 0.00 | 🆕 new | News |
