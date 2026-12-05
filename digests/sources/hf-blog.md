@@ -3,6 +3,7 @@
 
 | Date | Title | Topics | Score | Status | Source tags |
 |---|---|---|---|---|---|
+| 2026-12-04 | [Welcome Qwen 4: Cutting-edge intelligence on-device](https://huggingface.co/blog/qwen4) | — | 0.00 | 🆕 new | qwen4, multimodal, local-ai, moe |
 | 2026-12-02 | [Voice Code Bench joins the Open ASR Leaderboard](https://huggingface.co/blog/voice-code-bench) | `office-agent` `env-construction` | 0.33 | 🆕 new | audio, speech, leaderboard, datasets, evaluation |
 | 2026-11-28 | [Evaluating agents entirely on the Hub](https://huggingface.co/blog/agent-evals-on-the-hub) | `agent-infra` `env-construction` | 0.50 | 🆕 new | agents, evaluation, benchmark, inference, open-source |
 | 2026-11-27 | [Taking Trainium3 to the Track: Generating Videos with LTX-2.5](https://huggingface.co/blog/video-trainium3) | — | 0.00 | 🆕 new | partnerships, aws, neuron, hardware, diffusers, video, text-to-video |
