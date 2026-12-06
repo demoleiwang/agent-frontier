@@ -3,6 +3,7 @@
 
 | Date | Title | Topics | Score | Status | Source tags |
 |---|---|---|---|---|---|
+| 2026-12-05 | [Joint statement from OpenAI and Anthropic on recent advances in cryptography](https://openai.com/index/joint-statement-recent-advances-cryptography) | — | 0.00 | 🆕 new | Security |
 | 2026-12-04 | [Expanding AI access for California’s public servants](https://openai.com/index/expanding-ai-access-california-government) | — | 0.00 | 🆕 new | Global Affairs |
 | 2026-12-03 | [How we measure alignment](https://openai.com/index/how-we-measure-alignment) | — | 0.00 | 🆕 new | Safety and Alignment |
 | 2026-12-03 | [Intuit and OpenAI build NightFalcon to secure complex workflows](https://openai.com/business/customer-stories/intuit) | — | 0.00 | 🆕 new |  |
