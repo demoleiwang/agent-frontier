@@ -3,6 +3,7 @@
 
 | Date | Title | Topics | Score | Status | Source tags |
 |---|---|---|---|---|---|
+| 2026-12-07 | [What have we learnt about how AI systems can influence people?](https://www.aisi.gov.uk/blog/what-have-we-learnt-about-how-ai-systems-can-influence-people) | — | 0.00 | 🆕 new |  |
 | 2026-12-02 | [How AI systems are becoming harder to monitor](https://www.aisi.gov.uk/blog/how-ai-systems-are-becoming-harder-to-monitor) | — | 0.00 | 🆕 new |  |
 | 2026-12-02 | [Technical primer: The monitorability of frontier AI systems](https://www.aisi.gov.uk/blog/technical-primer-the-monitorability-of-frontier-ai-systems) | — | 0.00 | 🆕 new |  |
 | 2026-12-01 | [GPT-6 Astra and GPT-6.2 Astra solve Zero Energy, our hardest cyber range to date](https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date) | — | 0.00 | 🆕 new |  |

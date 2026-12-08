@@ -3,6 +3,7 @@
 
 | Date | Title | Topics | Score | Status | Source tags |
 |---|---|---|---|---|---|
+| 2026-12-07 | [Longitudinal simulations for evaluating AI health agents](https://developers.googleblog.com/evaluating-personal-ai-agents-with-longitudinal-simulation/) | `agent-infra` `personal-agent` `professional-agent` `env-construction` | 0.50 | 🆕 new | AI |
 | 2026-12-03 | [Bringing Google Antigravity to Your Eclipse IDE!](https://developers.googleblog.com/bringing-google-antigravity-to-your-eclipse-ide/) | `agent-infra` `env-construction` | 0.25 | 🆕 new | AI |
 | 2026-12-03 | [Catch token misuse with Agent Anomaly Detection](https://developers.googleblog.com/catch-token-misuse-with-agent-anomaly-detection/) | `agent-infra` | 0.25 | 🆕 new | Gemini |
 | 2026-12-02 | [Benchmarking MoE Training on Ironwood, Part 2: Pursuing peak performance](https://developers.googleblog.com/benchmarking-moe-training-on-ironwood-part-2-pursuing-peak-performance/) | — | 0.00 | 🆕 new | AI |

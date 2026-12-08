@@ -3,6 +3,8 @@
 
 | Date | Title | Topics | Score | Status | Source tags |
 |---|---|---|---|---|---|
+| 2026-12-08 | [Post-quantum SSH on the Hub](https://huggingface.co/blog/ssh-post-quantum) | — | 0.00 | 🆕 new | security, announcement |
+| 2026-12-07 | [Harness Adapters for All, Now!](https://huggingface.co/blog/harness-adapters-for-all) | `agentic-rl` `agent-infra` | 0.67 | 🆕 new | rl, trl, agents, lora, openenv, guide |
 | 2026-12-04 | [Welcome Qwen 4: Cutting-edge intelligence on-device](https://huggingface.co/blog/qwen4) | — | 0.00 | 🆕 new | qwen4, multimodal, local-ai, moe |
 | 2026-12-02 | [Voice Code Bench joins the Open ASR Leaderboard](https://huggingface.co/blog/voice-code-bench) | `office-agent` `env-construction` | 0.33 | 🆕 new | audio, speech, leaderboard, datasets, evaluation |
 | 2026-11-28 | [Evaluating agents entirely on the Hub](https://huggingface.co/blog/agent-evals-on-the-hub) | `agent-infra` `env-construction` | 0.50 | 🆕 new | agents, evaluation, benchmark, inference, open-source |
