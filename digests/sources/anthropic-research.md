@@ -3,6 +3,7 @@
 
 | Date | Title | Topics | Score | Status | Source tags |
 |---|---|---|---|---|---|
+| 2026-12-08 | [Using Claude to find a new dwarf planet candidate in public telescope data](https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data) | — | 0.00 | 🆕 new |  |
 | 2026-12-07 | [Can coding agents accelerate social science?](https://www.anthropic.com/research/social-science-rct) | `agent-infra` `office-agent` `professional-agent` | 0.50 | 🆕 new |  |
 | 2026-12-04 | [Measuring model capabilities for pacing the frontier](https://www.anthropic.com/research/measuring-capabilities-pacing-frontier) | `office-agent` `agentic-rl` | 0.33 | 🆕 new |  |
 | 2026-12-03 | [Looking back on the 2026 midterms](https://www.anthropic.com/research/2026-midterms) | — | 0.00 | 🆕 new |  |

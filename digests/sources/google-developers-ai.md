@@ -3,6 +3,10 @@
 
 | Date | Title | Topics | Score | Status | Source tags |
 |---|---|---|---|---|---|
+| 2026-12-08 | [Bringing Health AI to the Edge with MedGemma 2](https://developers.googleblog.com/bringing-health-ai-to-the-edge-with-medgemma-2/) | — | 0.00 | 🆕 new | AI |
+| 2026-12-08 | [On-device structured decisions in Google AI Edge Gallery](https://developers.googleblog.com/on-device-structured-decisions-in-google-ai-edge-gallery/) | — | 0.00 | 🆕 new | Mobile |
+| 2026-12-08 | [Optimizing Splash Attention with JAX and XLA on Ironwood (TPU v7x)](https://developers.googleblog.com/optimizing-splash-attention-with-jax-and-xla-on-ironwood-tpu-v7x/) | — | 0.00 | 🆕 new | AI |
+| 2026-12-08 | [Securing machine-to-machine access to Gemini Enterprise agents](https://developers.googleblog.com/securing-machine-to-machine-access-to-gemini-enterprise-agents/) | `agent-infra` | 0.50 | 🆕 new | AI |
 | 2026-12-07 | [Longitudinal simulations for evaluating AI health agents](https://developers.googleblog.com/evaluating-personal-ai-agents-with-longitudinal-simulation/) | `agent-infra` `personal-agent` `professional-agent` `env-construction` | 0.50 | 🆕 new | AI |
 | 2026-12-03 | [Bringing Google Antigravity to Your Eclipse IDE!](https://developers.googleblog.com/bringing-google-antigravity-to-your-eclipse-ide/) | `agent-infra` `env-construction` | 0.25 | 🆕 new | AI |
 | 2026-12-03 | [Catch token misuse with Agent Anomaly Detection](https://developers.googleblog.com/catch-token-misuse-with-agent-anomaly-detection/) | `agent-infra` | 0.25 | 🆕 new | Gemini |
