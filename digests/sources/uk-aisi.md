@@ -3,6 +3,7 @@
 
 | Date | Title | Topics | Score | Status | Source tags |
 |---|---|---|---|---|---|
+| 2026-12-10 | [Towards safer frontier AI development: our first technical best practices](https://www.aisi.gov.uk/blog/towards-safer-frontier-ai-development-our-first-technical-best-practices) | — | 0.00 | 🆕 new |  |
 | 2026-12-08 | [Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges](https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges) | — | 0.00 | 🆕 new |  |
 | 2026-12-07 | [What have we learnt about how AI systems can influence people?](https://www.aisi.gov.uk/blog/what-have-we-learnt-about-how-ai-systems-can-influence-people) | — | 0.00 | 🆕 new |  |
 | 2026-12-02 | [How AI systems are becoming harder to monitor](https://www.aisi.gov.uk/blog/how-ai-systems-are-becoming-harder-to-monitor) | — | 0.00 | 🆕 new |  |

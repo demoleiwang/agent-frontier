@@ -3,6 +3,10 @@
 
 | Date | Title | Topics | Score | Status | Source tags |
 |---|---|---|---|---|---|
+| 2026-12-10 | [Honoring human rights defenders](https://openai.com/index/honoring-human-rights-defenders) | — | 0.00 | 🆕 new | Global Affairs |
+| 2026-12-09 | [How much water and electricity does AI use?](https://openai.com/index/how-much-water-and-electricity-does-ai-use) | — | 0.00 | 🆕 new | Global Affairs |
+| 2026-12-09 | [How Mazda and OpenAI are rethinking automotive design with Astra](https://openai.com/index/mazda-openai-automotive-design-astra) | `agent-infra` | 0.17 | 🆕 new | AI Adoption |
+| 2026-12-09 | [OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm](https://openai.com/index/violence-interventions-in-chatgpt) | — | 0.00 | 🆕 new | Safety and Alignment |
 | 2026-12-08 | [Millennium expands access to OpenAI models and expertise](https://openai.com/index/millennium-expands-openai-access) | — | 0.00 | 🆕 new | Company |
 | 2026-12-08 | [Scaling a coordinated response to critical vulnerabilities](https://openai.com/index/vulnerability-response-with-ai) | — | 0.00 | 🆕 new | Security |
 | 2026-12-05 | [Joint statement from OpenAI and Anthropic on recent advances in cryptography](https://openai.com/index/joint-statement-recent-advances-cryptography) | — | 0.00 | 🆕 new | Security |

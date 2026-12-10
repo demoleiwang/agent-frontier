@@ -3,6 +3,8 @@
 
 | Date | Title | Topics | Score | Status | Source tags |
 |---|---|---|---|---|---|
+| 2026-12-10 | [Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations](https://huggingface.co/blog/evaleval-eu-ai-office) | `office-agent` `agent-eval-safety` | 0.50 | 🆕 new | evaluation, research, ethics, community, open-source-collab |
+| 2026-12-09 | [Can Your Agent's Memory Find the Answer? Introducing recall-eval](https://huggingface.co/blog/recall-eval) | `agent-infra` | 0.50 | 🆕 new | agents, datasets, evaluation, benchmark, open-source |
 | 2026-12-08 | [Post-quantum SSH on the Hub](https://huggingface.co/blog/ssh-post-quantum) | — | 0.00 | 🆕 new | security, announcement |
 | 2026-12-07 | [Harness Adapters for All, Now!](https://huggingface.co/blog/harness-adapters-for-all) | `agentic-rl` `agent-infra` | 0.67 | 🆕 new | rl, trl, agents, lora, openenv, guide |
 | 2026-12-04 | [Welcome Qwen 4: Cutting-edge intelligence on-device](https://huggingface.co/blog/qwen4) | — | 0.00 | 🆕 new | qwen4, multimodal, local-ai, moe |
