@@ -3,7 +3,11 @@
 
 | Date | Title | Topics | Score | Status | Source tags |
 |---|---|---|---|---|---|
+| 2026-12-11 | [Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets](https://huggingface.co/blog/hf-s3ream) | — | 0.00 | 🆕 new | guide, storage, jobs, aws, hub |
+| 2026-12-11 | [Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?](https://huggingface.co/blog/training-swarms-part-2) | `agent-infra` | 0.33 | 🆕 new | agents, evaluation, benchmark, local-ai, open-source |
+| 2026-12-10 | [Accelerating Color’s beta development with open models](https://huggingface.co/blog/color-speech) | — | 0.00 | 🆕 new | audio, case-studies, open-source-collab |
 | 2026-12-10 | [Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations](https://huggingface.co/blog/evaleval-eu-ai-office) | `office-agent` `agent-eval-safety` | 0.50 | 🆕 new | evaluation, research, ethics, community, open-source-collab |
+| 2026-12-10 | [Phonon TTS now speaks 15 languages](https://huggingface.co/blog/phonon-15-languages) | — | 0.00 | 🆕 new | audio, speech, leaderboard, multilingual |
 | 2026-12-09 | [Can Your Agent's Memory Find the Answer? Introducing recall-eval](https://huggingface.co/blog/recall-eval) | `agent-infra` | 0.50 | 🆕 new | agents, datasets, evaluation, benchmark, open-source |
 | 2026-12-08 | [Post-quantum SSH on the Hub](https://huggingface.co/blog/ssh-post-quantum) | — | 0.00 | 🆕 new | security, announcement |
 | 2026-12-07 | [Harness Adapters for All, Now!](https://huggingface.co/blog/harness-adapters-for-all) | `agentic-rl` `agent-infra` | 0.67 | 🆕 new | rl, trl, agents, lora, openenv, guide |

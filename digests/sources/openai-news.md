@@ -3,7 +3,10 @@
 
 | Date | Title | Topics | Score | Status | Source tags |
 |---|---|---|---|---|---|
+| 2026-12-10 | [Additional privacy information for Australian users](https://openai.com/policies/au-privacy-information) | — | 0.00 | 🆕 new |  |
 | 2026-12-10 | [Honoring human rights defenders](https://openai.com/index/honoring-human-rights-defenders) | — | 0.00 | 🆕 new | Global Affairs |
+| 2026-12-10 | [Investing in San Francisco](https://openai.com/index/investing-in-san-francisco-housing) | — | 0.00 | 🆕 new | Global Affairs |
+| 2026-12-10 | [Reconstructing molecular structures with AI](https://openai.com/index/reconstructing-molecular-structures-with-ai) | — | 0.00 | 🆕 new | Research |
 | 2026-12-09 | [How much water and electricity does AI use?](https://openai.com/index/how-much-water-and-electricity-does-ai-use) | — | 0.00 | 🆕 new | Global Affairs |
 | 2026-12-09 | [How Mazda and OpenAI are rethinking automotive design with Astra](https://openai.com/index/mazda-openai-automotive-design-astra) | `agent-infra` | 0.17 | 🆕 new | AI Adoption |
 | 2026-12-09 | [OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm](https://openai.com/index/violence-interventions-in-chatgpt) | — | 0.00 | 🆕 new | Safety and Alignment |

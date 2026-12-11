@@ -3,6 +3,7 @@
 
 | Date | Title | Topics | Score | Status | Source tags |
 |---|---|---|---|---|---|
+| 2026-12-10 | [Understanding the acceleration in AI capabilities](https://www.anthropic.com/research/acceleration-in-ai-capabilities) | — | 0.00 | 🆕 new |  |
 | 2026-12-09 | [The political economy of multi-agent governance](https://www.anthropic.com/research/multi-agent-governance) | `agent-infra` | 0.33 | 🆕 new |  |
 | 2026-12-08 | [Using Claude to find a new dwarf planet candidate in public telescope data](https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data) | — | 0.00 | 🆕 new |  |
 | 2026-12-07 | [Can coding agents accelerate social science?](https://www.anthropic.com/research/social-science-rct) | `agent-infra` `office-agent` `professional-agent` | 0.50 | 🆕 new |  |
