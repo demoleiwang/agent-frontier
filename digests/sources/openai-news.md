@@ -3,6 +3,9 @@
 
 | Date | Title | Topics | Score | Status | Source tags |
 |---|---|---|---|---|---|
+| 2026-12-11 | [Evaluating and tuning GPT-Live conversations with Audio Understanding](https://developers.openai.com/blog/evaluating-gpt-live-with-audio-understanding) | `agent-infra` | 0.17 | 🆕 new | Audio |
+| 2026-12-11 | [Introducing GPT‑6.3 Astra](https://openai.com/index/introducing-gpt-6-3-astra) | — | 0.00 | 🆕 new | Product |
+| 2026-12-11 | [How Mozilla used GPT-6 Cyber to find 146 Firefox bugs](https://openai.com/business/customer-stories/mozilla-firefox-security) | — | 0.00 | 🆕 new |  |
 | 2026-12-10 | [Additional privacy information for Australian users](https://openai.com/policies/au-privacy-information) | — | 0.00 | 🆕 new |  |
 | 2026-12-10 | [Honoring human rights defenders](https://openai.com/index/honoring-human-rights-defenders) | — | 0.00 | 🆕 new | Global Affairs |
 | 2026-12-10 | [Investing in San Francisco](https://openai.com/index/investing-in-san-francisco-housing) | — | 0.00 | 🆕 new | Global Affairs |
