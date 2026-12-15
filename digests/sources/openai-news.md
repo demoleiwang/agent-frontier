@@ -3,6 +3,18 @@
 
 | Date | Title | Topics | Score | Status | Source tags |
 |---|---|---|---|---|---|
+| 2026-12-15 | [Dynamic Weird Machine Programming](https://openai.com/index/dynamic-weird-machine-programming) | — | 0.00 | 🆕 new | Research |
+| 2026-12-15 | [AI use is accelerating. So is the gap between companies.](https://openai.com/index/enterprise-ai-in-2027) | `agent-infra` | 0.25 | 🆕 new | Company |
+| 2026-12-15 | [How Meesho lets AI clear low-risk pull requests](https://openai.com/business/customer-stories/meesho-code-review-codex) | — | 0.00 | 🆕 new |  |
+| 2026-12-15 | [The judgement bubble](https://openai.com/index/the-judgement-bubble) | — | 0.00 | 🆕 new | Intelligence Age |
+| 2026-12-14 | [At CodeRabbit, a designer turns ideas into software with Codex](https://openai.com/business/customer-stories/coderabbit-design-production-codex) | — | 0.00 | 🆕 new |  |
+| 2026-12-14 | [Is insurance the answer?](https://openai.com/index/is-insurance-the-answer) | `professional-agent` `agent-infra` | 0.50 | 🆕 new | Intelligence Age |
+| 2026-12-14 | [Meet Skydive](https://openai.com/index/meet-skydive) | — | 0.00 | 🆕 new | Product |
+| 2026-12-14 | [How teams across MIXI build software with Codex](https://openai.com/business/customer-stories/mixi-codex) | — | 0.00 | 🆕 new |  |
+| 2026-12-14 | [OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”](https://openai.com/index/norad-tracks-santa-2026) | — | 0.00 | 🆕 new |  |
+| 2026-12-14 | [Ollive AI keeps agents in check with the Decisions API and Codex](https://openai.com/business/customer-stories/ollive-ai-decisions-api) | `agent-infra` `professional-agent` | 0.50 | 🆕 new |  |
+| 2026-12-14 | [Preserving human understanding in the age of superintelligence](https://openai.com/index/preserving-human-understanding) | — | 0.00 | 🆕 new | Company |
+| 2026-12-13 | [Building a photorealistic browser game with GPT-6.3 Astra](https://developers.openai.com/blog/building-afterlight-with-astra) | — | 0.00 | 🆕 new | Codex |
 | 2026-12-11 | [Evaluating and tuning GPT-Live conversations with Audio Understanding](https://developers.openai.com/blog/evaluating-gpt-live-with-audio-understanding) | `agent-infra` | 0.17 | 🆕 new | Audio |
 | 2026-12-11 | [Introducing GPT‑6.3 Astra](https://openai.com/index/introducing-gpt-6-3-astra) | — | 0.00 | 🆕 new | Product |
 | 2026-12-11 | [How Mozilla used GPT-6 Cyber to find 146 Firefox bugs](https://openai.com/business/customer-stories/mozilla-firefox-security) | — | 0.00 | 🆕 new |  |
