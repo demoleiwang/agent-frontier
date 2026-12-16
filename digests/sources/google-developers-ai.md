@@ -3,6 +3,7 @@
 
 | Date | Title | Topics | Score | Status | Source tags |
 |---|---|---|---|---|---|
+| 2026-12-15 | [Google AI Studio: Publish more, see your data, track usage](https://developers.googleblog.com/publish-more-apps-google-ai-studio/) | — | 0.00 | 🆕 new | Web |
 | 2026-12-14 | [Discovery with trust: How we are connecting the agentic web with ARD and AI Catalog](https://developers.googleblog.com/connecting-the-agentic-web-with-ard-and-ai-catalog/) | `agent-infra` `env-construction` | 0.50 | 🆕 new | AI |
 | 2026-12-14 | [Tuning evaluation metrics to your agent's domain](https://developers.googleblog.com/tuning-evaluation-metrics-to-your-agents-domain/) | `agent-infra` | 0.42 | 🆕 new | AI |
 | 2026-12-09 | [Announcing ADK for Kotlin 2.0: Graph-Based Workflows and Production-Ready Agents for the JVM](https://developers.googleblog.com/announcing-adk-for-kotlin-20-graph-based-workflows-and-production-ready-agents-for-the-jvm/) | `agent-infra` | 0.50 | 🆕 new | AI |

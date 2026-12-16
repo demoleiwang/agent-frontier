@@ -3,6 +3,7 @@
 
 | Date | Title | Topics | Score | Status | Source tags |
 |---|---|---|---|---|---|
+| 2026-12-16 | [How Deutsche Telekom turns conversation into connection](https://openai.com/business/customer-stories/deutsche-telekom-iaw) | — | 0.00 | 🆕 new |  |
 | 2026-12-15 | [Dynamic Weird Machine Programming](https://openai.com/index/dynamic-weird-machine-programming) | — | 0.00 | 🆕 new | Research |
 | 2026-12-15 | [AI use is accelerating. So is the gap between companies.](https://openai.com/index/enterprise-ai-in-2027) | `agent-infra` | 0.25 | 🆕 new | Company |
 | 2026-12-15 | [How Meesho lets AI clear low-risk pull requests](https://openai.com/business/customer-stories/meesho-code-review-codex) | — | 0.00 | 🆕 new |  |

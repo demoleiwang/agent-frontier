@@ -4,6 +4,7 @@
 | Date | Title | Topics | Score | Status | Source tags |
 |---|---|---|---|---|---|
 | 2026-12-15 | [Disrupting a deceptive recruitment operation](https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia) | — | 0.00 | 🆕 new |  |
+| 2026-12-15 | [Policy principles for embedding independent evaluators in frontier AI companies](https://www.anthropic.com/news/policy-principles-embedded-evaluators) | — | 0.00 | 🆕 new |  |
 | 2026-12-10 | [Updating the alignment and AI R&D risk assessments from our August Risk Report](https://www.anthropic.com/news/risk-report-updates) | `agent-eval-safety` | 0.27 | 🆕 new |  |
 | 2026-12-05 | [Joint statement from Anthropic and OpenAI on recent advances in cryptography](https://www.anthropic.com/news/joint-statement-cryptography) | — | 0.00 | 🆕 new |  |
 | 2026-12-02 | [Joint statement on transition to post-quantum cryptography](https://www.anthropic.com/news/joint-statement-post-quantum-cryptography) | — | 0.00 | 🆕 new |  |
