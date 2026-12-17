@@ -3,6 +3,7 @@
 
 | Date | Title | Topics | Score | Status | Source tags |
 |---|---|---|---|---|---|
+| 2026-12-16 | [Advancing the Model Hardware Standard with Arm](https://www.anthropic.com/news/model-hardware-standard-arm) | `env-construction` `agent-infra` | 0.17 | 🆕 new |  |
 | 2026-12-15 | [Disrupting a deceptive recruitment operation](https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia) | — | 0.00 | 🆕 new |  |
 | 2026-12-15 | [Policy principles for embedding independent evaluators in frontier AI companies](https://www.anthropic.com/news/policy-principles-embedded-evaluators) | — | 0.00 | 🆕 new |  |
 | 2026-12-10 | [Updating the alignment and AI R&D risk assessments from our August Risk Report](https://www.anthropic.com/news/risk-report-updates) | `agent-eval-safety` | 0.27 | 🆕 new |  |

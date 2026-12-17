@@ -3,6 +3,7 @@
 
 | Date | Title | Topics | Score | Status | Source tags |
 |---|---|---|---|---|---|
+| 2026-12-16 | [tokenizers v1.0.0: Faster. Correct. Everywhere.](https://huggingface.co/blog/tokenizers-v1-release) | — | 0.00 | 🆕 new | announcement, tokenizers, tokenization, rust, performance, open-source |
 | 2026-12-15 | [Introducing Diffusers.js: local image, video and music generation in your browser](https://huggingface.co/blog/diffusersjs) | `agent-infra` | 0.25 | 🆕 new | announcement, diffusers.js, diffusers, webgpu, javascript, on-device |
 | 2026-12-15 | [Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB](https://huggingface.co/blog/phonon-small) | — | 0.00 | 🆕 new | audio, speech, on-device, open-source |
 | 2026-12-11 | [Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets](https://huggingface.co/blog/hf-s3ream) | — | 0.00 | 🆕 new | guide, storage, jobs, aws, hub |

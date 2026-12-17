@@ -3,6 +3,8 @@
 
 | Date | Title | Topics | Score | Status | Source tags |
 |---|---|---|---|---|---|
+| 2026-12-16 | [Announcing ADK for Java 2.0: Graph-Based Workflows for Production JVM Agents](https://developers.googleblog.com/announcing-adk-for-java-20-graph-based-workflows-for-production-jvm-agents/) | `agent-infra` | 0.50 | 🆕 new | AI |
+| 2026-12-16 | [Evaluating sandbox agents with Harbor on Gemini platform](https://developers.googleblog.com/evaluating-sandbox-agents-with-harbor-on-gemini-platform/) | `env-construction` `agent-infra` `agent-eval-safety` | 0.50 | 🆕 new | AI |
 | 2026-12-15 | [Google AI Studio: Publish more, see your data, track usage](https://developers.googleblog.com/publish-more-apps-google-ai-studio/) | — | 0.00 | 🆕 new | Web |
 | 2026-12-14 | [Discovery with trust: How we are connecting the agentic web with ARD and AI Catalog](https://developers.googleblog.com/connecting-the-agentic-web-with-ard-and-ai-catalog/) | `agent-infra` `env-construction` | 0.50 | 🆕 new | AI |
 | 2026-12-14 | [Tuning evaluation metrics to your agent's domain](https://developers.googleblog.com/tuning-evaluation-metrics-to-your-agents-domain/) | `agent-infra` | 0.42 | 🆕 new | AI |
