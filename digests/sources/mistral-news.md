@@ -3,6 +3,7 @@
 
 | Date | Title | Topics | Score | Status | Source tags |
 |---|---|---|---|---|---|
+| 2026-12-17 | [Mistral 5. Nano and Flash](https://mistral.ai/news/mistral-5) | — | 0.00 | 🆕 new | News |
 | 2026-12-03 | [Introducing Mistral Crash Dynamics.](https://mistral.ai/news/mistral-crash-dynamics) | — | 0.00 | 🆕 new | News |
 | 2026-12-02 | [Content authenticity and detection tools for generative AI transparency](https://mistral.ai/news/content-authenticity) | — | 0.00 | 🆕 new | News |
 | 2026-12-02 | [GLM-5.4 is now available on Mistral Cloud, on day zero.](https://mistral.ai/news/glm-5-4) | — | 0.00 | 🆕 new | News |

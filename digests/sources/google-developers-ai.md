@@ -3,6 +3,7 @@
 
 | Date | Title | Topics | Score | Status | Source tags |
 |---|---|---|---|---|---|
+| 2026-12-17 | [Run Gemma 4 faster on desktop with new LiteRT accelerators](https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/) | — | 0.00 | 🆕 new | AI |
 | 2026-12-16 | [Announcing ADK for Java 2.0: Graph-Based Workflows for Production JVM Agents](https://developers.googleblog.com/announcing-adk-for-java-20-graph-based-workflows-for-production-jvm-agents/) | `agent-infra` | 0.50 | 🆕 new | AI |
 | 2026-12-16 | [Evaluating sandbox agents with Harbor on Gemini platform](https://developers.googleblog.com/evaluating-sandbox-agents-with-harbor-on-gemini-platform/) | `env-construction` `agent-infra` `agent-eval-safety` | 0.50 | 🆕 new | AI |
 | 2026-12-15 | [Google AI Studio: Publish more, see your data, track usage](https://developers.googleblog.com/publish-more-apps-google-ai-studio/) | — | 0.00 | 🆕 new | Web |

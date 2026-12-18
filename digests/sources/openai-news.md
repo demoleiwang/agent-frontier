@@ -3,6 +3,8 @@
 
 | Date | Title | Topics | Score | Status | Source tags |
 |---|---|---|---|---|---|
+| 2026-12-17 | [Global post-election report](https://openai.com/index/global-post-election-report) | — | 0.00 | 🆕 new | Global Affairs |
+| 2026-12-17 | [PerfectTed is making AI everyone’s advantage](https://openai.com/business/customer-stories/perfectted) | — | 0.00 | 🆕 new |  |
 | 2026-12-16 | [How Brex is testing Daybreak to speed up security reviews](https://openai.com/business/customer-stories/brex-daybreak-security-reviews) | — | 0.00 | 🆕 new |  |
 | 2026-12-16 | [How Deutsche Telekom turns conversation into connection](https://openai.com/business/customer-stories/deutsche-telekom-iaw) | — | 0.00 | 🆕 new |  |
 | 2026-12-15 | [Dynamic Weird Machine Programming](https://openai.com/index/dynamic-weird-machine-programming) | — | 0.00 | 🆕 new | Research |
