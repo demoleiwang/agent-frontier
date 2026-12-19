@@ -3,6 +3,12 @@
 
 | Date | Title | Topics | Score | Status | Source tags |
 |---|---|---|---|---|---|
+| 2026-12-18 | [How a small wealth firm puts ChatGPT, Codex, and dots to work](https://openai.com/business/customer-stories/abundance-wealth-counselors) | — | 0.00 | 🆕 new |  |
+| 2026-12-18 | [From better models to faster inference with Etched](https://openai.com/index/faster-inference-with-etched) | — | 0.00 | 🆕 new |  |
+| 2026-12-18 | [How we built Intelligent UI in ChatGPT](https://openai.com/index/how-we-built-intelligent-ui) | — | 0.00 | 🆕 new | Engineering |
+| 2026-12-18 | [Staying in the loop: Measuring human oversight of agent-mediated AI research](https://openai.com/index/human-oversight-of-ai-research) | `agent-infra` | 0.25 | 🆕 new | Research |
+| 2026-12-18 | [Introducing GPT-Live-1.2 with full-duplex video](https://openai.com/index/introducing-gpt-live-1-2) | — | 0.00 | 🆕 new | Release |
+| 2026-12-18 | [Market beyond your means](https://openai.com/index/market-beyond-your-means) | — | 0.00 | 🆕 new | Product |
 | 2026-12-17 | [Global post-election report](https://openai.com/index/global-post-election-report) | — | 0.00 | 🆕 new | Global Affairs |
 | 2026-12-17 | [PerfectTed is making AI everyone’s advantage](https://openai.com/business/customer-stories/perfectted) | — | 0.00 | 🆕 new |  |
 | 2026-12-16 | [How Brex is testing Daybreak to speed up security reviews](https://openai.com/business/customer-stories/brex-daybreak-security-reviews) | — | 0.00 | 🆕 new |  |

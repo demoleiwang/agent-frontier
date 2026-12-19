@@ -3,6 +3,7 @@
 
 | Date | Title | Topics | Score | Status | Source tags |
 |---|---|---|---|---|---|
+| 2026-12-18 | [The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level](https://huggingface.co/blog/qwen4-harness-adapters) | `agentic-rl` `agent-infra` `agent-eval-safety` | 0.50 | 🆕 new | rl, trl, agents, lora, evaluation |
 | 2026-12-17 | [Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness](https://huggingface.co/blog/mapping-evaluation-ecosystem) | — | 0.00 | 🆕 new | evaluation, research, policy, community |
 | 2026-12-17 | [SmolSwarm: learning to collaborate through self-distillation](https://huggingface.co/blog/smolswarm) | `agent-infra` | 0.33 | 🆕 new | agents, post-training, datasets, evaluation, open-source |
 | 2026-12-16 | [tokenizers v1.0.0: Faster. Correct. Everywhere.](https://huggingface.co/blog/tokenizers-v1-release) | — | 0.00 | 🆕 new | announcement, tokenizers, tokenization, rust, performance, open-source |

@@ -3,6 +3,10 @@
 
 | Date | Title | Topics | Score | Status | Source tags |
 |---|---|---|---|---|---|
+| 2026-12-18 | [Go agentic across robotics domains with Gemini Helium and Google Antigravity](https://developers.googleblog.com/go-agentic-across-robotics-domains-with-gemini-helium-and-google-antigravity/) | `agent-infra` | 0.50 | 🆕 new | AI |
+| 2026-12-18 | [Self evolving AI in practice: Six emerging enterprise patterns](https://developers.googleblog.com/self-evolving-ai-in-practice-six-emerging-enterprise-patterns/) | `agent-infra` | 0.25 | 🆕 new | AI |
+| 2026-12-18 | [Thinking Less, Answering Faster: RL Fine-Tuning Gemma 4 for BigQuery Conversational Analytics with Tunix on TPUs](https://developers.googleblog.com/thinking-less-answering-faster-rl-fine-tuning-gemma-4-for-bigquery-conversational-analytics-with-tunix-on-tpus/) | `agentic-rl` `agent-infra` | 0.33 | 🆕 new | AI |
+| 2026-12-18 | [Upgrading from TensorFlow Lite to LiteRT for faster, smaller, more capable apps](https://developers.googleblog.com/upgrading-from-tensorflow-lite-to-litert-for-faster-smaller-more-capable-apps/) | — | 0.00 | 🆕 new | Mobile |
 | 2026-12-17 | [Run Gemma 4 faster on desktop with new LiteRT accelerators](https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/) | — | 0.00 | 🆕 new | AI |
 | 2026-12-16 | [Announcing ADK for Java 2.0: Graph-Based Workflows for Production JVM Agents](https://developers.googleblog.com/announcing-adk-for-java-20-graph-based-workflows-for-production-jvm-agents/) | `agent-infra` | 0.50 | 🆕 new | AI |
 | 2026-12-16 | [Evaluating sandbox agents with Harbor on Gemini platform](https://developers.googleblog.com/evaluating-sandbox-agents-with-harbor-on-gemini-platform/) | `env-construction` `agent-infra` `agent-eval-safety` | 0.50 | 🆕 new | AI |
