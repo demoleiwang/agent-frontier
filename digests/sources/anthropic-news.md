@@ -3,6 +3,8 @@
 
 | Date | Title | Topics | Score | Status | Source tags |
 |---|---|---|---|---|---|
+| 2026-12-21 | [Piloting a speed limit on AI self-improvement](https://www.anthropic.com/news/piloting-a-speed-limit) | — | 0.00 | 🆕 new |  |
+| 2026-12-21 | [Updating Claude’s constitution](https://www.anthropic.com/news/updating-claudes-constitution) | `agent-infra` | 0.17 | 🆕 new |  |
 | 2026-12-18 | [Expanding our safeguards on AI research](https://www.anthropic.com/news/expanding-safeguards-ai-research) | — | 0.00 | 🆕 new |  |
 | 2026-12-16 | [Advancing the Model Hardware Standard with Arm](https://www.anthropic.com/news/model-hardware-standard-arm) | `env-construction` `agent-infra` | 0.17 | 🆕 new |  |
 | 2026-12-15 | [Disrupting a deceptive recruitment operation](https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia) | — | 0.00 | 🆕 new |  |

@@ -3,6 +3,8 @@
 
 | Date | Title | Topics | Score | Status | Source tags |
 |---|---|---|---|---|---|
+| 2026-12-21 | [How AI is changing AI research](https://www.anthropic.com/research/ai-changing-ai-research) | `agent-infra` | 0.17 | 🆕 new |  |
+| 2026-12-21 | [Sharing our current approach to aligning Claude](https://www.anthropic.com/research/aligning-claude) | — | 0.00 | 🆕 new |  |
 | 2026-12-17 | [Progress on FlashProve: New features and improved efficiency](https://www.anthropic.com/research/progress-on-flashprove) | — | 0.00 | 🆕 new |  |
 | 2026-12-15 | [Anthropic Economic Index data release: December 2026](https://www.anthropic.com/research/economic-index-data-release-december-2026) | — | 0.00 | 🆕 new |  |
 | 2026-12-15 | [Anthropic Economic Index report: Undercurrents](https://www.anthropic.com/research/economic-index-december-2026-report) | — | 0.00 | 🆕 new |  |

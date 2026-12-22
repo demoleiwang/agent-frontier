@@ -3,6 +3,12 @@
 
 | Date | Title | Topics | Score | Status | Source tags |
 |---|---|---|---|---|---|
+| 2026-12-22 | [Updates for developers building with voice](https://developers.openai.com/blog/updates-audio-models) | — | 0.00 | 🆕 new | Audio |
+| 2026-12-21 | [GPT-Ada helps physicists make progress on decades-old problems](https://openai.com/index/gpt-ada-physics) | — | 0.00 | 🆕 new | Science |
+| 2026-12-21 | [Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak](https://openai.com/index/introducing-gpt-6-2-cyber) | — | 0.00 | 🆕 new | Product |
+| 2026-12-21 | [The next generation of game development](https://openai.com/index/next-generation-game-development) | — | 0.00 | 🆕 new | Publication |
+| 2026-12-21 | [Introducing OpenAI Voyager](https://openai.com/index/voyager) | — | 0.00 | 🆕 new | Release |
+| 2026-12-21 | [Web-based agent collaboration with dots](https://developers.openai.com/blog/webmcp-with-dots) | `agent-infra` | 0.25 | 🆕 new | General |
 | 2026-12-18 | [How a small wealth firm puts ChatGPT, Codex, and dots to work](https://openai.com/business/customer-stories/abundance-wealth-counselors) | — | 0.00 | 🆕 new |  |
 | 2026-12-18 | [From better models to faster inference with Etched](https://openai.com/index/faster-inference-with-etched) | — | 0.00 | 🆕 new |  |
 | 2026-12-18 | [How we built Intelligent UI in ChatGPT](https://openai.com/index/how-we-built-intelligent-ui) | — | 0.00 | 🆕 new | Engineering |
@@ -29,6 +35,7 @@
 | 2026-12-11 | [Introducing GPT‑6.3 Astra](https://openai.com/index/introducing-gpt-6-3-astra) | — | 0.00 | 🆕 new | Product |
 | 2026-12-11 | [How Mozilla used GPT-6 Cyber to find 146 Firefox bugs](https://openai.com/business/customer-stories/mozilla-firefox-security) | — | 0.00 | 🆕 new |  |
 | 2026-12-10 | [Additional privacy information for Australian users](https://openai.com/policies/au-privacy-information) | — | 0.00 | 🆕 new |  |
+| 2026-12-10 | [Firmware Vulnerability Research With Codex](https://openai.com/business/learn/firmware-vulnerability-research-with-codex) | — | 0.00 | 🆕 new | Guides |
 | 2026-12-10 | [Honoring human rights defenders](https://openai.com/index/honoring-human-rights-defenders) | — | 0.00 | 🆕 new | Global Affairs |
 | 2026-12-10 | [Investing in San Francisco](https://openai.com/index/investing-in-san-francisco-housing) | — | 0.00 | 🆕 new | Global Affairs |
 | 2026-12-10 | [Reconstructing molecular structures with AI](https://openai.com/index/reconstructing-molecular-structures-with-ai) | — | 0.00 | 🆕 new | Research |

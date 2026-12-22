@@ -3,6 +3,7 @@
 
 | Date | Title | Topics | Score | Status | Source tags |
 |---|---|---|---|---|---|
+| 2026-12-21 | [Using decision models with A2UI](https://developers.googleblog.com/using-decision-models-with-a2ui/) | — | 0.00 | 🆕 new | Mobile |
 | 2026-12-18 | [Go agentic across robotics domains with Gemini Helium and Google Antigravity](https://developers.googleblog.com/go-agentic-across-robotics-domains-with-gemini-helium-and-google-antigravity/) | `agent-infra` | 0.50 | 🆕 new | AI |
 | 2026-12-18 | [Self evolving AI in practice: Six emerging enterprise patterns](https://developers.googleblog.com/self-evolving-ai-in-practice-six-emerging-enterprise-patterns/) | `agent-infra` | 0.25 | 🆕 new | AI |
 | 2026-12-18 | [Thinking Less, Answering Faster: RL Fine-Tuning Gemma 4 for BigQuery Conversational Analytics with Tunix on TPUs](https://developers.googleblog.com/thinking-less-answering-faster-rl-fine-tuning-gemma-4-for-bigquery-conversational-analytics-with-tunix-on-tpus/) | `agentic-rl` `agent-infra` | 0.33 | 🆕 new | AI |
