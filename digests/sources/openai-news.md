@@ -3,6 +3,9 @@
 
 | Date | Title | Topics | Score | Status | Source tags |
 |---|---|---|---|---|---|
+| 2026-12-22 | [The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra](https://openai.com/index/chatgpt-financial-services-updates) | — | 0.00 | 🆕 new | Product |
+| 2026-12-22 | [An update on OpenAI’s approach to safety cases](https://openai.com/index/openai-safety-cases-update) | `agent-eval-safety` | 0.40 | 🆕 new | Safety and Alignment |
+| 2026-12-22 | [Opening an OpenAI Office in Canada](https://openai.com/index/opening-an-openai-office-in-canada) | — | 0.00 | 🆕 new | Company |
 | 2026-12-22 | [Updates for developers building with voice](https://developers.openai.com/blog/updates-audio-models) | — | 0.00 | 🆕 new | Audio |
 | 2026-12-21 | [GPT-Ada helps physicists make progress on decades-old problems](https://openai.com/index/gpt-ada-physics) | — | 0.00 | 🆕 new | Science |
 | 2026-12-21 | [Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak](https://openai.com/index/introducing-gpt-6-2-cyber) | — | 0.00 | 🆕 new | Product |

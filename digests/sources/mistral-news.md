@@ -3,6 +3,7 @@
 
 | Date | Title | Topics | Score | Status | Source tags |
 |---|---|---|---|---|---|
+| 2026-12-22 | [Mistral Discovery: Frontier AI in the hands of scientists](https://mistral.ai/news/mistral-discovery) | — | 0.00 | 🆕 new | News |
 | 2026-12-17 | [Mistral 5. Nano and Flash](https://mistral.ai/news/mistral-5) | — | 0.00 | 🆕 new | News |
 | 2026-12-03 | [Introducing Mistral Crash Dynamics.](https://mistral.ai/news/mistral-crash-dynamics) | — | 0.00 | 🆕 new | News |
 | 2026-12-02 | [Content authenticity and detection tools for generative AI transparency](https://mistral.ai/news/content-authenticity) | — | 0.00 | 🆕 new | News |
