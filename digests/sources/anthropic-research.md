@@ -3,6 +3,7 @@
 
 | Date | Title | Topics | Score | Status | Source tags |
 |---|---|---|---|---|---|
+| 2026-12-23 | [Tools for building a golden library for all of mathematics](https://www.anthropic.com/research/tools-for-a-golden-library) | — | 0.00 | 🆕 new |  |
 | 2026-12-22 | [OSS Scanner: Early results and updates](https://www.anthropic.com/research/oss-scanner-dec-2026) | — | 0.00 | 🆕 new |  |
 | 2026-12-22 | [Will Claude discover dark matter? No, but it can help (a lot)](https://www.anthropic.com/research/will-claude-discover-dark-matter) | — | 0.00 | 🆕 new |  |
 | 2026-12-21 | [How AI is changing AI research](https://www.anthropic.com/research/ai-changing-ai-research) | `agent-infra` | 0.17 | 🆕 new |  |

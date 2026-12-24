@@ -3,6 +3,8 @@
 
 | Date | Title | Topics | Score | Status | Source tags |
 |---|---|---|---|---|---|
+| 2026-12-23 | [Animating worlds](https://openai.com/index/animating-worlds) | — | 0.00 | 🆕 new | Research |
+| 2026-12-23 | [A Sonnet for Another Machine](https://openai.com/index/surprising-agent-behavior-in-eim1) | `agent-infra` | 0.17 | 🆕 new | Safety and Alignment |
 | 2026-12-22 | [The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra](https://openai.com/index/chatgpt-financial-services-updates) | — | 0.00 | 🆕 new | Product |
 | 2026-12-22 | [An update on OpenAI’s approach to safety cases](https://openai.com/index/openai-safety-cases-update) | `agent-eval-safety` | 0.40 | 🆕 new | Safety and Alignment |
 | 2026-12-22 | [Opening an OpenAI Office in Canada](https://openai.com/index/opening-an-openai-office-in-canada) | — | 0.00 | 🆕 new | Company |
