@@ -3,12 +3,19 @@
 
 | Date | Title | Topics | Score | Status | Source tags |
 |---|---|---|---|---|---|
-| 2026-12-18 | [The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level](https://huggingface.co/blog/qwen4-harness-adapters) | `agentic-rl` `agent-infra` `agent-eval-safety` | 0.50 | 🆕 new | rl, trl, agents, lora, evaluation |
-| 2026-12-17 | [Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness](https://huggingface.co/blog/mapping-evaluation-ecosystem) | — | 0.00 | 🆕 new | evaluation, research, policy, community |
-| 2026-12-17 | [SmolSwarm: learning to collaborate through self-distillation](https://huggingface.co/blog/smolswarm) | `agent-infra` | 0.33 | 🆕 new | agents, post-training, datasets, evaluation, open-source |
-| 2026-12-16 | [tokenizers v1.0.0: Faster. Correct. Everywhere.](https://huggingface.co/blog/tokenizers-v1-release) | — | 0.00 | 🆕 new | announcement, tokenizers, tokenization, rust, performance, open-source |
-| 2026-12-15 | [Introducing Diffusers.js: local image, video and music generation in your browser](https://huggingface.co/blog/diffusersjs) | `agent-infra` | 0.25 | 🆕 new | announcement, diffusers.js, diffusers, webgpu, javascript, on-device |
-| 2026-12-15 | [Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB](https://huggingface.co/blog/phonon-small) | — | 0.00 | 🆕 new | audio, speech, on-device, open-source |
+| 2026-12-21 | [From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano](https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck) | `agent-infra` | 0.50 | 🆕 new |  |
+| 2026-12-21 | [Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters](https://huggingface.co/blog/LiquidAI/lfm3-dflash2) | — | 0.00 | 🆕 new |  |
+| 2026-12-18 | [The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level](https://huggingface.co/blog/qwen4-harness-adapters) | `agentic-rl` `agent-infra` `agent-eval-safety` | 0.50 | 🆕 new |  |
+| 2026-12-17 | [Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch](https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2) | — | 0.00 | 🆕 new |  |
+| 2026-12-17 | [Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness](https://huggingface.co/blog/mapping-evaluation-ecosystem) | — | 0.00 | 🆕 new |  |
+| 2026-12-17 | [Adding segmentation and text-free pointing to vLLM for Molmo 3](https://huggingface.co/blog/allenai/molmo3-vllm) | — | 0.00 | 🆕 new |  |
+| 2026-12-17 | [SmolSwarm: learning to collaborate through self-distillation](https://huggingface.co/blog/smolswarm) | `agent-infra` | 0.33 | 🆕 new |  |
+| 2026-12-16 | [Hugging Face Memo Series](https://huggingface.co/blog/huggingface/hugging-face-memo-series-security) | — | 0.00 | 🆕 new |  |
+| 2026-12-16 | [tokenizers v1.0.0: Faster. Correct. Everywhere.](https://huggingface.co/blog/tokenizers-v1-release) | — | 0.00 | 🆕 new |  |
+| 2026-12-15 | [Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation](https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm) | — | 0.00 | 🆕 new |  |
+| 2026-12-15 | [Introducing Diffusers.js: local image, video and music generation in your browser](https://huggingface.co/blog/diffusersjs) | `agent-infra` | 0.25 | 🆕 new |  |
+| 2026-12-15 | [Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB](https://huggingface.co/blog/phonon-small) | — | 0.00 | 🆕 new |  |
+| 2026-12-15 | [Building Robust and Domain-Adapted Tabular Foundation Models](https://huggingface.co/blog/ibm-research/rad-tfm) | — | 0.00 | 🆕 new |  |
 | 2026-12-11 | [Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets](https://huggingface.co/blog/hf-s3ream) | — | 0.00 | 🆕 new | guide, storage, jobs, aws, hub |
 | 2026-12-11 | [Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?](https://huggingface.co/blog/training-swarms-part-2) | `agent-infra` | 0.33 | 🆕 new | agents, evaluation, benchmark, local-ai, open-source |
 | 2026-12-10 | [Accelerating Color’s beta development with open models](https://huggingface.co/blog/color-speech) | — | 0.00 | 🆕 new | audio, case-studies, open-source-collab |
