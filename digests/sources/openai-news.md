@@ -3,6 +3,8 @@
 
 | Date | Title | Topics | Score | Status | Source tags |
 |---|---|---|---|---|---|
+| 2026-12-30 | [OpenAI for Developers in 2025](https://developers.openai.com/blog/openai-for-developers-2025) | `agent-infra` | 0.17 | 🆕 new | General |
+| 2026-12-29 | [How to make your 3D worlds sound better](https://developers.openai.com/blog/how-to-make-your-3d-worlds-sound-better) | — | 0.00 | 🆕 new | Audio, Codex |
 | 2026-12-23 | [Animating worlds](https://openai.com/index/animating-worlds) | — | 0.00 | 🆕 new | Research |
 | 2026-12-23 | [A Sonnet for Another Machine](https://openai.com/index/surprising-agent-behavior-in-eim1) | `agent-infra` | 0.17 | 🆕 new | Safety and Alignment |
 | 2026-12-22 | [The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra](https://openai.com/index/chatgpt-financial-services-updates) | — | 0.00 | 🆕 new | Product |
