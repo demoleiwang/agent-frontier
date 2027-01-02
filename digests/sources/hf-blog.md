@@ -3,7 +3,7 @@
 
 | Date | Title | Topics | Score | Status | Source tags |
 |---|---|---|---|---|---|
-| 2026-12-30 | [Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data](https://huggingface.co/blog/agentic-resource-discovery) | `agent-infra` | 0.50 | 🆕 new | announcement, agents, mcp, datasets, open-source |
+| 2026-12-31 | [Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data](https://huggingface.co/blog/agentic-resource-discovery) | `agent-infra` | 0.50 | 🆕 new | announcement, agents, mcp, datasets, open-source |
 | 2026-12-21 | [From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano](https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck) | `agent-infra` | 0.50 | 🆕 new |  |
 | 2026-12-21 | [Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters](https://huggingface.co/blog/LiquidAI/lfm3-dflash2) | — | 0.00 | 🆕 new |  |
 | 2026-12-18 | [The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level](https://huggingface.co/blog/qwen4-harness-adapters) | `agentic-rl` `agent-infra` `agent-eval-safety` | 0.50 | 🆕 new | rl, trl, agents, lora, evaluation |
